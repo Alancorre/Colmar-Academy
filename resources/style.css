@@ -1,3 +1,382 @@
 body {
     font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #414141;
+}
+
+@media screen and (min-width: 481px) {
+    .mobile-header, .mobile-video, .mobile-info-image {
+        display: none;
+    }
+}
+
+p {
+    font-size: 18px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    background-color: white;
+    height: 64px;
+    border-bottom: 3px solid #a1a1a1;
+    box-sizing: border-box;
+}
+
+header .logo {
+    display: flex;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+}
+
+header a {
+    text-decoration: none;
+    color: #414141;
+}
+
+main {
+    margin-top: 64px;
+}
+
+.intro {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 24px;
+    background-color: #dadada;
+    gap: 24px;
+}
+
+.intro img {
+    width: 60%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.intro-text h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+#start-here {
+    padding: 12px 24px;
+    background-color: #424242;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.info {
+    display: flex;
+    flex-direction: row;
+}
+
+.practice {
+    display: flex;
+    flex-direction: column;
+    padding: 32px 24px;
+    width: 60%;
+}
+
+.practice img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.practice h1 {
+    margin-top: 32px;
+    margin-bottom: 24px;
+}
+
+.info-cards {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    border-left: #dadada solid 2px;
+}
+
+.card {
+    display: inline-flex;
+    padding: 16px;
+    justify-content: space-between;
+    border-top: #dadada solid 2px;
+}
+
+.card img {
+    width: 35%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.card-info {
+    width: 65%;
+    padding-left: 16px;
+    align-content: center;
+}
+
+.card-info a {
+    text-decoration: none;
+    color: #0783b4;
+}
+
+.card-info p,
+.card-info h2 {
+    margin: 8px 0;
+}
+
+.learning {
+    display: flex;
+    flex-direction: column;
+    padding: 32px 72px;
+    align-items: center;
+    background-color: #dadada;
+}
+
+.learning h1 {
+    margin: 0;
+    margin-bottom: 32px;
+    font-size: 36px;
+}
+
+.courses {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.course {
+    display: inline-flex;
+    flex-direction: column;
+    width: 30%;
+    background-color: white;
+}
+
+.course img {
+    width: 100%;
+    height: auto;
+}
+
+.course-info {
+    padding: 16px 16px 24px 16px;
+}
+
+.course p {
+    margin: 0;
+    margin-top: 8px;
+}
+
+.course h2 {
+    margin: 0;
+    margin-bottom: 16px;
+}
+
+.exhibit h1 {
+    margin: 0;
+    margin: 32px 0;
+    font-size: 36px;
+    text-align: center;
+}
+
+.exhibit-main {
+    display: flex;
+    flex-direction: row;
+}
+
+.urban-render {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: 0 24px 32px 24px;
+}
+
+.urban-render img {
+    width: 100%;
+    height: auto;
+}
+
+.urban-render h2 {
+    margin: 0;
+    margin-top: 24px;
+}
+
+.urban-render p {
+    margin: 0;
+    margin-top: 8px;
+}
+
+.thesis-cards {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+}
+
+.thesis-card {
+    display: inline-flex;
+    padding: 16px;
+    justify-content: space-between;
+    gap: 16px;
+    border-top: #dadada solid 2px;
+}
+
+.thesis-card img {
+    width: 35%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.thesis-info {
+    width: 65%;
+}
+
+footer {
+    display: flex;
+    border-top: #dadada solid 2px;
+    justify-content: space-between;
+    padding: 16px 24px;
+    margin-bottom: 24px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin: 0;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: #414141;
+}
+
+@media screen and (max-width: 480px) {
+
+    header nav ul,
+    header .logo,
+    .exhibit-main,
+    .desktop-info-image,
+    .practice,
+    .course img,
+    .course p,
+    .thesis-cards,
+    .urban-render h2,
+    .urban-render p,
+    footer ul {
+        display: none;
+    }
+
+    header {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .mobile-header {
+        display: flex;
+        align-items: center;
+        gap: 64px;
+    }
+
+    .mobile-header img {
+        width: 40px;
+        height: auto;
+    }
+
+    .intro {
+        flex-direction: column;
+        padding: 0;
+        gap: 0;
+    }
+
+    .intro img {
+        width: 100%;
+        height: auto;
+        border-radius: 0;
+    }
+
+    .intro-text {
+        padding: 32px 16px;
+    }
+
+    .intro h2 {
+        margin-top: 32px;
+        margin-bottom: 24px;
+    }
+
+    #start-here {
+        margin: 0;
+    }
+
+    .info-cards {
+        flex-direction: column;
+        width: 100%;
+        gap: 64px;
+        padding: 16px;
+    }
+
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        border: none;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        border-radius: 0;
+        margin-bottom: 16px;
+    }
+
+    .learning {
+        background-color: white;
+        border: #dadada solid 2px;
+        padding: 32px 16px;
+    }
+
+    .learning h1 {
+        margin-bottom: 16px;
+    }
+
+    .courses {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .course {
+        width: 100%;
+        background-color: #dadada;
+    }
+
+    .course h2 {
+        margin: 0;
+    }
+
+    .exhibit {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .exhibit h1 {
+        margin-bottom: 16px;
+    }
 }
